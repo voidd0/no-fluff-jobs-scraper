@@ -1,0 +1,176 @@
+[
+  {
+    "offerId": "SKQKAXAX",
+    "title": "Senior Software Engineer with Python",
+    "companyName": "CodiLime",
+    "category": "Backend",
+    "technology": "Python",
+    "seniority": [
+      "senior"
+    ],
+    "workMode": "remote",
+    "skills": [
+      "Python",
+      "AI",
+      "Testing"
+    ],
+    "niceToHaveSkills": null,
+    "city": "Remote",
+    "street": null,
+    "locations": [
+      "Warszawa"
+    ],
+    "latitude": null,
+    "longitude": null,
+    "salaryFrom": 20500,
+    "salaryTo": 30000,
+    "currency": "PLN",
+    "salaryInterval": "month",
+    "salaryType": "net",
+    "contractType": "B2B",
+    "contractTypes": [
+      "B2B"
+    ],
+    "salaries": [
+      {
+        "contractType": "B2B",
+        "from": 20500,
+        "to": 30000,
+        "currency": "PLN",
+        "interval": "month",
+        "type": "net"
+      }
+    ],
+    "salaryVisible": true,
+    "postedAt": "2026-11-18T23:01:38Z",
+    "renewedAt": "2026-11-30T23:01:38Z",
+    "expiresAt": null,
+    "companySize": null,
+    "recruitmentLanguages": null,
+    "benefits": null,
+    "onlineInterview": false,
+    "openToUkrainians": false,
+    "promoted": true,
+    "companyLogo": "https://static.nofluffjobs.com/companies/logos/jobs_listing/pozostale_kanaly_20211005_124140.png",
+    "companyUrl": null,
+    "url": "https://nofluffjobs.com/pl/job/senior-software-engineer-with-python-codilime-remote-2",
+    "searchUrl": "https://nofluffjobs.com/pl/?criteria=requirement%3DPython",
+    "scrapedAt": "2026-12-02T02:42:01Z"
+  },
+  {
+    "offerId": "S3WLEQZD",
+    "title": "Programista/ka Python, C++",
+    "companyName": "Redge Technologies",
+    "category": "Backend",
+    "technology": "Python",
+    "seniority": [
+      "mid"
+    ],
+    "workMode": "hybrid",
+    "skills": [
+      "Python",
+      "C++",
+      "API"
+    ],
+    "niceToHaveSkills": null,
+    "city": "Wrocław",
+    "street": "ul.Ostródzka",
+    "locations": [
+      "Wrocław"
+    ],
+    "latitude": 51.1532638,
+    "longitude": 16.9360847,
+    "salaryFrom": 12000,
+    "salaryTo": 18000,
+    "currency": "PLN",
+    "salaryInterval": "month",
+    "salaryType": "net",
+    "contractType": "B2B",
+    "contractTypes": [
+      "B2B"
+    ],
+    "salaries": [
+      {
+        "contractType": "B2B",
+        "from": 12000,
+        "to": 18000,
+        "currency": "PLN",
+        "interval": "month",
+        "type": "net"
+      }
+    ],
+    "salaryVisible": true,
+    "postedAt": "2026-11-18T23:00:58Z",
+    "renewedAt": "2026-11-30T23:00:58Z",
+    "expiresAt": null,
+    "companySize": null,
+    "recruitmentLanguages": null,
+    "benefits": null,
+    "onlineInterview": false,
+    "openToUkrainians": false,
+    "promoted": false,
+    "companyLogo": "https://static.nofluffjobs.com/companies/logos/jobs_listing/zrzut_ekranu_20260428_o_141904_20260428_141914.png",
+    "companyUrl": null,
+    "url": "https://nofluffjobs.com/pl/job/programista-ka-python-c--redge-technologies-wroclaw",
+    "searchUrl": "https://nofluffjobs.com/pl/?criteria=requirement%3DPython",
+    "scrapedAt": "2026-12-02T02:42:01Z"
+  },
+  {
+    "offerId": "VG9KQNWR",
+    "title": "Starszy/Lider Programista/ Starsza/Liderka Programistka Python, C++",
+    "companyName": "Redge Technologies",
+    "category": "Backend",
+    "technology": "Python",
+    "seniority": [
+      "senior"
+    ],
+    "workMode": "hybrid",
+    "skills": [
+      "Python",
+      "API",
+      "C++"
+    ],
+    "niceToHaveSkills": null,
+    "city": "Wrocław",
+    "street": "ul.Ostródzka",
+    "locations": [
+      "Wrocław"
+    ],
+    "latitude": 51.1532638,
+    "longitude": 16.9360847,
+    "salaryFrom": 18000,
+    "salaryTo": 24000,
+    "currency": "PLN",
+    "salaryInterval": "month",
+    "salaryType": "net",
+    "contractType": "B2B",
+    "contractTypes": [
+      "B2B"
+    ],
+    "salaries": [
+      {
+        "contractType": "B2B",
+        "from": 18000,
+        "to": 24000,
+        "currency": "PLN",
+        "interval": "month",
+        "type": "net"
+      }
+    ],
+    "salaryVisible": true,
+    "postedAt": "2026-11-18T23:00:37Z",
+    "renewedAt": "2026-11-30T23:00:37Z",
+    "expiresAt": null,
+    "companySize": null,
+    "recruitmentLanguages": null,
+    "benefits": null,
+    "onlineInterview": false,
+    "openToUkrainians": false,
+    "promoted": false,
+    "companyLogo": "https://static.nofluffjobs.com/companies/logos/jobs_listing/zrzut_ekranu_20260428_o_141904_20260428_141914.png",
+    "companyUrl": null,
+    "url": "https://nofluffjobs.com/pl/job/starszy-lider-programista-starsza-liderka-programistka-python-c--redge-technologies-wroclaw",
+    "searchUrl": "https://nofluffjobs.com/pl/?criteria=requirement%3DPython",
+    "scrapedAt": "2026-12-02T02:42:01Z"
+  }
+]
